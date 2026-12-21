@@ -1,0 +1,9 @@
+{
+  "simulated_change": [
+    "Review resource: AppRole",
+    "Review resource: LogPolicy",
+    "Review resource: Private0",
+    "Review resource: RejectedTraffic"
+  ],
+  "after_restoring_baseline": []
+}

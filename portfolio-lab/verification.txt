@@ -1,0 +1,21 @@
+test_benign (test_directory.Replay.test_benign) ... ok
+test_directory (test_directory.Replay.test_directory) ... ok
+test_domain (test_directory.Replay.test_domain) ... ok
+test_duplicate (test_directory.Replay.test_duplicate) ... ok
+test_host (test_directory.Replay.test_host) ... ok
+test_incidents (test_directory.Replay.test_incidents) ... ok
+test_limit (test_directory.Replay.test_limit) ... ok
+test_unknown (test_directory.Replay.test_unknown) ... ok
+test_xml (test_directory.Replay.test_xml) ... ok
+test_account_isolation (test_lab.Tests.test_account_isolation) ... ok
+test_duplicate (test_lab.Tests.test_duplicate) ... ok
+test_expiry (test_lab.Tests.test_expiry) ... ok
+test_incidents (test_lab.Tests.test_incidents) ... ok
+test_noise (test_lab.Tests.test_noise) ... ok
+test_sorted (test_lab.Tests.test_sorted) ... ok
+test_unprivileged (test_lab.Tests.test_unprivileged) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.218s
+
+OK

@@ -1,22 +1,21 @@
-# AWS infrastructure and policy lab
+# Network change review for AWS
 
-AI-assisted portfolio extension, isolated from the original application.
+[22-resource stack](network.json) · [Simulated incident](change-report.json) · [Test results](verification.txt)
 
-## Architecture and scope
+A reviewer needs to know when an infrastructure change modifies data access or removes logging. This offline lab checks a versioned CloudFormation stack against a Python baseline, then returns a nonzero exit code if review is required. The baseline extends the earlier 18-resource network in lab.py.
 
-CloudFormation JSON generator -> local policy checks -> template.json. The template defines a two-AZ VPC, isolated private routes, encrypted versioned S3 storage, and a narrowly scoped ECS task role. No compute, NAT, load balancer or live deployment is included. Checks are narrow regression rules, not a complete security audit. Validate with CloudFormation tooling and a change set in a sandbox before any AWS deployment. The retained bucket would need manual cleanup.
+## Reproduce the review
 
-## Reproduce locally
+From this directory with Python 3.12 in a fresh virtual environment run
 
-Python 3.11+ in an isolated environment. No third-party packages needed. 
+    pip install -r requirements-review.txt
+    sh verify.sh
+    python guard.py
 
-```sh
-python lab.py template.json
-python -m unittest -v
-```
+The first command installs cfn-lint and Bandit. The shell gate runs tests, lint, snapshot review and static analysis. Run python guard.py network.json to check a single file. To reproduce the regression, the no-argument command replaces the app role action, enables a public IP, removes the TLS bucket policy and removes rejected-flow logging in memory. Four resources require review. Restoring the baseline clears all four.
 
-See the checked-in results and test results for the local run. No live services were created.
+## Why these changes matter
 
-## Interview exercise
+Two isolated subnets share a route table with an S3 gateway endpoint scoped to the task role and app log prefix. A separate service role delivers rejected VPC traffic to a log group with 14-day retention. No applications or secrets are provisioned.
 
-Run the tests, explain each data flow and failure case, then modify a rule or metric, add a test and explain the limitations before representing the project as a demonstrated skill.
+A failed gate requires a reviewer to inspect the template diff, confirm the business reason, and test the fix on a copy. Protect changes to the baseline and verification code separately in a real pipeline. Exact comparison will flag harmless changes and cannot establish that the baseline itself is safe. Input is a trusted local JSON file. The stack has passed local validation only. AWS deployment, log delivery and billing have not been exercised. Storage is retained on stack removal. AI-assisted project.

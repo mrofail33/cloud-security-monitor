@@ -1,0 +1,53 @@
+{
+  "records": 10,
+  "alerts": [
+    {
+      "type": "repeated authentication failure",
+      "key": [
+        "lab-dc",
+        "example\\alex"
+      ],
+      "severity": "medium",
+      "evidence": [
+        "lab-dc:1",
+        "lab-dc:2",
+        "lab-dc:3",
+        "lab-dc:4",
+        "lab-dc:5"
+      ]
+    },
+    {
+      "type": "success after repeated failures",
+      "key": [
+        "lab-dc",
+        "example\\alex"
+      ],
+      "severity": "high",
+      "evidence": [
+        "lab-dc:1",
+        "lab-dc:2",
+        "lab-dc:3",
+        "lab-dc:4",
+        "lab-dc:5",
+        "lab-dc:6"
+      ]
+    },
+    {
+      "type": "privileged group membership changed",
+      "key": [
+        "lab-dc",
+        "s-1-5-21-100-200-300-1201"
+      ],
+      "severity": "high",
+      "evidence": [
+        "lab-dc:7"
+      ]
+    }
+  ],
+  "manual_review": [
+    {
+      "record": "lab-dc:9",
+      "status": "unknown group, resolve SID before disposition"
+    }
+  ]
+}

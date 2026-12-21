@@ -1,0 +1,132 @@
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4625</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>1</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:00:30+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4625</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>2</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:01:00+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4625</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>3</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:01:30+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4625</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>4</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:02:00+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4625</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>5</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:02:30+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4624</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>6</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:03:00+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">alex</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4728</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>7</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:03:30+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetSid">S-1-5-21-100-200-300-512</Data>
+      <Data Name="MemberSid">S-1-5-21-100-200-300-1201</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4732</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>8</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:04:00+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetSid">S-1-5-21-100-200-300-1101</Data>
+      <Data Name="MemberSid">S-1-5-21-100-200-300-1201</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4756</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>9</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:04:30+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetSid">S-1-5-21-100-200-300-9999</Data>
+      <Data Name="MemberSid">S-1-5-21-100-200-300-1201</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Channel>Security</Channel>
+      <EventID>4624</EventID>
+      <Computer>lab-dc</Computer>
+      <EventRecordID>10</EventRecordID>
+      <TimeCreated SystemTime="2026-01-01T00:05:00+00:00" />
+    </System>
+    <EventData>
+      <Data Name="TargetDomainName">EXAMPLE</Data>
+      <Data Name="TargetUserName">casey</Data>
+    </EventData>
+  </Event>
+</Events>
