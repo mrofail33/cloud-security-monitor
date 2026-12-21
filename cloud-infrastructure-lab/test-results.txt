@@ -1,0 +1,13 @@
+test_access (test_lab.Tests.test_access) ... ok
+test_backup (test_lab.Tests.test_backup) ... ok
+test_baseline (test_lab.Tests.test_baseline) ... ok
+test_iam (test_lab.Tests.test_iam) ... ok
+test_ingress (test_lab.Tests.test_ingress) ... ok
+test_public_ip (test_lab.Tests.test_public_ip) ... ok
+test_route (test_lab.Tests.test_route) ... ok
+test_storage (test_lab.Tests.test_storage) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK
