@@ -1,0 +1,12 @@
+test_account_isolation (test_lab.Tests.test_account_isolation) ... ok
+test_duplicate (test_lab.Tests.test_duplicate) ... ok
+test_expiry (test_lab.Tests.test_expiry) ... ok
+test_incidents (test_lab.Tests.test_incidents) ... ok
+test_noise (test_lab.Tests.test_noise) ... ok
+test_sorted (test_lab.Tests.test_sorted) ... ok
+test_unprivileged (test_lab.Tests.test_unprivileged) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

@@ -1,0 +1,44 @@
+[
+  {
+    "type": "repeated authentication failure",
+    "key": [
+      "lab-dc",
+      "lab-user"
+    ],
+    "severity": "medium",
+    "evidence": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "type": "success after repeated failures",
+    "key": [
+      "lab-dc",
+      "lab-user"
+    ],
+    "severity": "high",
+    "evidence": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "type": "privileged group membership changed",
+    "key": [
+      "lab-dc",
+      "lab-user"
+    ],
+    "severity": "high",
+    "evidence": [
+      "6"
+    ]
+  }
+]
